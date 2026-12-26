@@ -1,276 +1,195 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MYTH LABEL | Official Website</title>
-
+<meta name="theme-color" content="#09090d">
+<title>MYTH LABEL | Official Entertainment</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
---black:#08070b;
---pink:#e64c96;
---light:#ffb5d8;
---silver:#c8c6d0;
---panel:#1b111b;
-  8d aesthetic 
-
-}
-body{
-background:radial-gradient(ellipse at top,#45152f,var(--black) 60%);
-color:#fff5fa;
-font-family:Arial,sans-serif;
-}
-header{
-position:sticky;top:0;z-index:10;
-background:#08070bf5;
-border-bottom:1px solid #e64c9670;
-padding:18px;
-text-align:center;
-}
-.logo{
-font-size:27px;font-weight:900;
-letter-spacing:5px;color:var(--light);
-text-shadow:0 3px #79264e,0 0 20px var(--pink);
-margin-bottom:17px;
-}
-nav{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
-nav button{
-background:none;border:none;color:var(--silver);
-font-size:11px;cursor:pointer;
-letter-spacing:1px;padding:5px;
-}
-nav button:hover{color:var(--light)}
-.page{display:none;animation:fade .5s}
-.page.active{display:block}
-@keyframes fade{
-from{opacity:0;transform:translateY(12px)}
-to{opacity:1;transform:translateY(0)}
-}
-.hero{
-min-height:550px;display:flex;align-items:center;
-justify-content:center;text-align:center;padding:30px;
-background:radial-gradient(ellipse,#85265380,transparent 65%);
-position:relative;overflow:hidden;
-}
-.hero:before{
-content:"";position:absolute;width:350px;height:350px;
-border:1px solid #e64c9680;border-radius:50%;
-box-shadow:0 0 80px #e64c9650;
-}
-.hero-content{position:relative;z-index:1}
-.hero h1{
-font-size:clamp(38px,9vw,80px);
-letter-spacing:7px;color:#ffe5f1;
-text-shadow:0 3px #e64c96,0 8px #722344,0 15px 25px #000;
-}
-.hero h2{font-size:13px;letter-spacing:6px;color:var(--silver);margin-top:20px}
-.hero p{max-width:500px;margin:25px auto;line-height:1.9;color:#e3cad8;font-size:13px}
-.btn{
-background:linear-gradient(135deg,#ffb5d8,#b52c70);
-color:white;border:1px solid #ffd9eb;
-padding:13px 24px;border-radius:5px;
-font-weight:bold;letter-spacing:2px;cursor:pointer;
-box-shadow:0 5px #651638,0 10px 25px #e64c9640;
-}
-section{padding:55px 7%}
-.heading{text-align:center;margin-bottom:30px}
-.heading h2{color:var(--light);letter-spacing:4px;font-size:25px}
-.heading p{color:var(--silver);font-size:12px;margin-top:10px}
-.about{max-width:750px;text-align:center;margin:auto;line-height:2;color:#d8c4d1;font-size:13px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
-.card{
-background:linear-gradient(145deg,#382034,#130d15);
-border:1px solid #b94b806b;border-radius:12px;
-padding:27px 18px;text-align:center;
-box-shadow:0 8px 0 #080609,0 15px 25px #0008;
-transition:.3s;
-}
-.card:hover{transform:translateY(-8px);border-color:var(--pink)}
-.symbol{font-size:38px;color:var(--pink);margin-bottom:15px;text-shadow:0 0 20px var(--pink)}
-.card h3{color:var(--light);margin-bottom:12px;letter-spacing:2px}
-.card p{font-size:12px;color:var(--silver);line-height:1.8}
-.notice{
-max-width:700px;margin:15px auto;padding:22px;
-background:var(--panel);border-left:3px solid var(--pink);
-}
-.notice h3{color:var(--light);margin-bottom:10px}
-.notice p{font-size:12px;color:var(--silver);line-height:1.8}
-form{
-max-width:470px;margin:auto;padding:25px;
-background:var(--panel);border:1px solid #b94b806b;border-radius:12px;
-}
-form h3{text-align:center;color:var(--light);margin-bottom:20px}
-input,select,textarea{
-width:100%;padding:13px;margin:10px 0;
-background:#09070c;border:1px solid #76506b;
-color:white;border-radius:5px;
-}
-textarea{min-height:100px}
-form .btn{width:100%}
-.message{text-align:center;color:var(--light);font-size:12px;margin-top:12px}
-.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:15px}
-.stat{text-align:center;padding:25px;background:var(--panel);border:1px solid var(--pink);border-radius:10px}
-.stat strong{display:block;color:var(--pink);font-size:28px;margin-bottom:8px}
-.stat span{font-size:11px;color:var(--silver)}
-footer{text-align:center;padding:35px 15px;border-top:1px solid #e64c9650;color:var(--silver);font-size:11px;line-height:2}
-footer h2{color:var(--light);letter-spacing:5px}
-@media(max-width:600px){
-nav{gap:9px}
-nav button{font-size:10px}
-.hero{min-height:450px}
-}
+:root{--bg:#09090d;--panel:#17151c;--panel2:#211b25;--pink:#d69abb;--pink2:#f0c8df;--silver:#c7c5d0;--muted:#aaa4b2;--line:#76566f;--white:#f8f3f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% 0%,#30202f 0,#100d14 34%,var(--bg) 72%);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.topbar{position:sticky;top:0;z-index:20;background:#0c0a10eF;backdrop-filter:blur(14px);border-bottom:1px solid #594452;padding:12px 14px}.brand-small{text-align:center;font-weight:800;letter-spacing:4px;color:var(--pink2);font-size:14px}.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:10px}.nav button,.btn{border:1px solid var(--line);border-radius:999px;padding:10px 15px;background:#211829;color:var(--white);font-weight:700}.nav button.active,.btn.primary{background:linear-gradient(135deg,#f0c8df,#b77eaa);color:#171019;border-color:#f0c8df}.nav button:hover,.btn:hover{filter:brightness(1.13);transform:translateY(-1px)}
+main{max-width:980px;margin:auto;padding:22px 15px 55px}.hero{text-align:center;padding:42px 15px 35px}.logo{width:145px;height:145px;margin:0 auto 18px;border-radius:50%;border:3px solid var(--silver);box-shadow:0 0 0 7px #d69abb25,0 0 35px #d69abb55;background:radial-gradient(circle,#514052,#17131d 70%);display:grid;place-items:center;font-family:Georgia,serif;font-size:64px;color:#eee1ec;letter-spacing:-8px}.eyebrow{letter-spacing:5px;color:var(--silver);font-size:11px}.hero h1{font-size:clamp(35px,8vw,65px);line-height:1.05;letter-spacing:3px;margin:10px 0;color:var(--white)}.hero h1 span{display:block;color:var(--pink)}.tagline{color:#d9c6d6;font-size:17px}.date{color:var(--muted);font-size:13px}.section{margin:24px 0;background:linear-gradient(145deg,#211b25,#15121a);border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 12px 35px #0005}.section h2{margin:0 0 16px;text-align:center;color:var(--pink2);font-size:clamp(22px,5vw,30px)}.section h3{color:var(--pink2);margin:0 0 8px}.lead{text-align:center;color:#ddd2df;max-width:720px;margin:0 auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}.card{background:#211829;border:1px solid #755570;border-radius:18px;padding:18px;text-align:center}.card .symbol{font-size:30px}.card p{color:#c9bfcc;margin:6px 0}.muted{color:var(--muted)}.social{display:grid;gap:12px;max-width:620px;margin:18px auto}.social a{display:block;text-decoration:none;text-align:center;border:1px solid #6e596e;background:#29222e;color:white;padding:15px;border-radius:15px;font-weight:700}.social a:hover{background:#403044}.pill{display:inline-block;border:1px solid #8c6b87;color:var(--pink2);border-radius:99px;padding:4px 11px;font-size:12px;margin:3px}.form{display:grid;gap:11px;max-width:650px;margin:auto}.form input,.form textarea,.form select{width:100%;background:#0f0d13;border:1px solid #665365;border-radius:12px;color:white;padding:12px}.form textarea{min-height:95px;resize:vertical}.form label{font-size:13px;color:#e3d5e2}.form button{border:0}.notice{background:#29212d;border-left:3px solid var(--pink);padding:12px 14px;border-radius:8px;color:#d8cedb;font-size:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}.small{font-size:12px;padding:7px 12px}.hidden{display:none!important}.footer{text-align:center;color:#928895;padding:30px 10px;font-size:12px}.admin-box{border:1px dashed #b88aaa;padding:17px;border-radius:16px;margin-top:14px}.status{color:#c9a6bf;font-size:13px}.member-photo{width:100%;height:145px;border-radius:12px;background:linear-gradient(135deg,#4a3448,#17131d);display:grid;place-items:center;color:#e5c8dc;font-size:36px;margin-bottom:12px;overflow:hidden}.member-photo img{width:100%;height:100%;object-fit:cover}.tabs-note{font-size:12px;color:var(--muted);text-align:center}
+@media(max-width:560px){.section{padding:19px 15px;border-radius:20px}.nav button{font-size:12px;padding:9px 11px}.hero{padding-top:30px}.two{grid-template-columns:1fr}.logo{width:125px;height:125px;font-size:55px}}
 </style>
 </head>
-
 <body>
-<header>
-<div class="logo">MYTH LABEL</div>
-<nav>
-<button onclick="show('home')">HOME</button>
-<button onclick="show('about')">ABOUT</button>
-<button onclick="show('artists')">ARTISTS</button>
-<button onclick="show('trainees')">TRAINEES</button>
-<button onclick="show('audition')">AUDITION</button>
-<button onclick="show('schedule')">SCHEDULE</button>
-<button onclick="show('news')">NEWS</button>
-<button onclick="show('login')">LOGIN</button>
-<button onclick="show('register')">REGISTER</button>
-<button onclick="show('admin')">ADMIN</button>
-</nav>
+<header class="topbar">
+  <div class="brand-small">M Y T H&nbsp; L A B E L</div>
+  <nav class="nav" aria-label="Navigasi utama">
+    <button class="active" data-go="home">🏠 Profile Agensi</button>
+    <button data-go="team">👑 Jabatan Inti</button>
+    <button data-go="staff">💼 Staff</button>
+    <button data-go="artists">🌟 Member & Trainee</button>
+    <button data-go="audition">✦ Audition</button>
+    <button data-go="schedule">📅 Schedule</button>
+    <button data-go="news">📢 Announcement</button>
+    <button data-go="account">🔐 Account</button>
+  </nav>
 </header>
-
-<!-- HOME -->
-<div id="home" class="page active">
-<div class="hero">
-<div class="hero-content">
-<p>OFFICIAL K-POP ENTERTAINMENT AGENCY</p>
-<h1>MYTH LABEL</h1>
-<h2>BEYOND THE ORDINARY.</h2>
-<p>
-Where dreams are created, talents are discovered,
-and extraordinary legends are born.
-<br>
-Tempat mimpi diciptakan dan bakat luar biasa ditemukan.
-</p>
-<button class="btn" onclick="show('about')">DISCOVER MORE</button>
-</div>
-</div>
-<section>
-<div class="heading"><h2>WELCOME TO MYTH LABEL</h2><p>A world of extraordinary talents.</p></div>
-<p class="about">
-MYTH LABEL is an independent K-pop entertainment agency.
-We create opportunities for talented individuals to shine.
-<br><br>
-MYTH LABEL adalah agensi hiburan K-pop independen yang
-memberikan kesempatan bagi individu berbakat untuk bersinar.
-</p>
+<main>
+<section id="home">
+  <div class="hero">
+    <div class="logo">M</div>
+    <div class="eyebrow">K-POP ENTERTAINMENT AGENCY</div>
+    <h1>MYTH <span>LABEL</span></h1>
+    <div class="tagline">✦ Where Dreams Become Stars ✦</div>
+    <div class="date">EST. 2026 · OFFICIAL AGENCY WEBSITE</div>
+  </div>
+  <div class="section">
+    <h2>✧ About MYTH LABEL ✧</h2>
+    <p class="lead">MYTH LABEL adalah agensi hiburan yang berfokus pada pengembangan talenta, musik, kreativitas, dan dunia performance. Kami membangun ruang bagi para artist dan trainee untuk berkembang, berkarya, dan menemukan warna mereka sendiri.</p>
+  </div>
+  <div class="section">
+    <h2>✨ What We Do</h2>
+    <div class="grid">
+      <div class="card"><div class="symbol">🎤</div><h3>Artist Training</h3><p>Vocal, rap, dance, stage presence, dan public speaking.</p></div>
+      <div class="card"><div class="symbol">🎬</div><h3>Creative Production</h3><p>Music concept, visual direction, poster, video, dan konten.</p></div>
+      <div class="card"><div class="symbol">🌟</div><h3>Talent Management</h3><p>Pengelolaan artist, project, aktivitas, dan jadwal.</p></div>
+      <div class="card"><div class="symbol">📱</div><h3>Branding & Media</h3><p>Identitas artist dan publikasi media sosial resmi.</p></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>👥 Meet Our Team</h2>
+    <div class="grid">
+      <div class="card"><div class="symbol">👑</div><h3>Jabatan Inti</h3><p>Founder, CEO, Director</p><button class="btn small" data-go="team">View Team</button></div>
+      <div class="card"><div class="symbol">💼</div><h3>Staff</h3><p>Creative, manager, designer, dan lainnya.</p><button class="btn small" data-go="staff">View Staff</button></div>
+      <div class="card"><div class="symbol">🌟</div><h3>Artists & Trainees</h3><p>Kenali talent MYTH LABEL.</p><button class="btn small" data-go="artists">Explore</button></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>📱 Follow Our Official Accounts</h2>
+    <p class="lead">Stay connected and follow our latest updates.</p>
+    <div class="social">
+      <a href="#" onclick="return noLink()">▶ YouTube · Add official link</a>
+      <a href="#" onclick="return noLink()">♪ TikTok · Add official link</a>
+      <a href="#" onclick="return noLink()">◎ Instagram · Add official link</a>
+    </div>
+    <p class="tabs-note">Edit tautan media sosial melalui bagian pengaturan kode.</p>
+  </div>
 </section>
-<section>
-<div class="heading"><h2>EXPLORE OUR WORLD</h2><p>Discover more about us.</p></div>
-<div class="cards">
-<div class="card"><div class="symbol">♛</div><h3>ARTISTS</h3><p>Meet our artists and groups.</p><br><button class="btn" onclick="show('artists')">EXPLORE</button></div>
-<div class="card"><div class="symbol">✧</div><h3>TRAINEES</h3><p>Meet our future stars.</p><br><button class="btn" onclick="show('trainees')">EXPLORE</button></div>
-<div class="card"><div class="symbol">♡</div><h3>AUDITION</h3><p>Your journey starts here.</p><br><button class="btn" onclick="show('audition')">APPLY</button></div>
-</div>
-</section>
-</div>
 
-<!-- ABOUT -->
-<div id="about" class="page">
-<section>
-<div class="heading"><h2>ABOUT MYTH LABEL</h2><p>Our identity, vision and mission.</p></div>
-<p class="about">
-MYTH LABEL is an independent K-pop entertainment agency
-built on creativity, passion, and ambition.
-We aim to discover unique talents and develop extraordinary artists.
-<br><br>
-MYTH LABEL adalah agensi hiburan independen yang dibangun
-atas kreativitas, semangat, dan ambisi. Kami ingin menemukan
-bakat unik dan mengembangkan artis luar biasa.
-</p>
-<div class="cards" style="margin-top:35px">
-<div class="card"><div class="symbol">✦</div><h3>OUR VISION</h3><p>Inspiring the next generation of artists.<br>Menginspirasi generasi artis berikutnya.</p></div>
-<div class="card"><div class="symbol">♕</div><h3>OUR MISSION</h3><p>Discovering and developing talents.<br>Menemukan dan mengembangkan bakat.</p></div>
-</div>
+<section id="team" class="section hidden">
+  <h2>👑 Core Management</h2><p class="lead">The people behind MYTH LABEL.</p>
+  <div id="teamList" class="grid"></div>
 </section>
-</div>
-
-<!-- ARTISTS -->
-<div id="artists" class="page">
-<section>
-<div class="heading"><h2>OUR ARTISTS</h2><p>Meet the stars of MYTH LABEL.</p></div>
-<div class="cards">
-<div class="card"><div class="symbol">♛</div><h3>GROUP PROFILE</h3><p>Official group profile coming soon.<br>Profil grup segera diumumkan.</p></div>
-<div class="card"><div class="symbol">✦</div><h3>SOLO ARTISTS</h3><p>Our solo artists will be announced soon.</p></div>
-</div>
+<section id="staff" class="section hidden">
+  <h2>💼 Our Staff</h2><p class="lead">Meet the creative team supporting our artists.</p>
+  <div id="staffList" class="grid"></div>
 </section>
-</div>
-
-<!-- TRAINEES -->
-<div id="trainees" class="page">
-<section>
-<div class="heading"><h2>OUR TRAINEES</h2><p>The next generation begins here.</p></div>
-<div class="cards">
-<div class="card"><div class="symbol">♡</div><h3>TRAINEE DIRECTORY</h3><p>Trainee profiles coming soon.<br>Profil trainee segera diumumkan.</p></div>
-</div>
+<section id="artists" class="section hidden">
+  <h2>🌟 Artists & Trainees</h2><p class="lead">Discover the talents and future stars of MYTH LABEL.</p>
+  <div class="item-actions"><button class="btn small primary" onclick="filterArtists('all')">All</button><button class="btn small" onclick="filterArtists('Artist')">Artists</button><button class="btn small" onclick="filterArtists('Trainee')">Trainees</button></div>
+  <div id="artistList" class="grid" style="margin-top:16px"></div>
 </section>
-</div>
-
-<!-- AUDITION -->
-<div id="audition" class="page">
-<section>
-<div class="heading"><h2>ONLINE AUDITION</h2><p>Show your talent. Begin your journey.</p></div>
-<form id="auditionForm">
-<h3>APPLICATION FORM</h3>
-<input placeholder="Full Name / Nama Lengkap" required>
-<input type="email" placeholder="Email Address" required>
-<input type="date" aria-label="Date of birth" required>
-<select required><option value="">Select Category / Pilih Kategori</option><option>Vocal</option><option>Dance</option><option>Rap</option><option>Acting</option></select>
-<textarea placeholder="Introduce yourself / Perkenalkan dirimu"></textarea>
-<button class="btn">SUBMIT APPLICATION</button>
-<p class="message" id="auditionMessage"></p>
-</form>
+<section id="audition" class="section hidden">
+  <h2>✦ Online Audition</h2><p class="lead">Show us your talent. Complete the form below to submit your application.</p>
+  <form class="form" id="auditionForm">
+    <label>Full name<input name="name" required placeholder="Your full name"></label>
+    <label>Stage name (optional)<input name="stage" placeholder="Stage name"></label>
+    <div class="two"><label>Age<input name="age" type="number" min="13" max="99" required placeholder="Age"></label><label>Category<select name="category" required><option value="">Choose category</option><option>Vocal</option><option>Rap</option><option>Dance</option><option>Acting</option><option>Model</option><option>All-rounder</option></select></label></div>
+    <label>Contact / social media<input name="contact" required placeholder="Instagram / email / contact"></label>
+    <label>Experience and introduction<textarea name="intro" required placeholder="Tell us about yourself and your talent"></textarea></label>
+    <button class="btn primary" type="submit">Submit Audition</button>
+    <div class="notice">Demo form: data hanya tersimpan di browser perangkat ini. Belum mengirim aplikasi ke server agensi.</div>
+  </form>
+  <p id="auditionStatus" class="status" aria-live="polite"></p>
 </section>
-</div>
-
-<!-- SCHEDULE -->
-<div id="schedule" class="page">
-<section>
-<div class="heading"><h2>OFFICIAL SCHEDULE</h2><p>Upcoming activities and events.</p></div>
-<div class="notice"><h3>UPCOMING EVENTS</h3><p>No official schedule announced yet.<br>Belum ada jadwal resmi yang diumumkan.</p></div>
+<section id="schedule" class="section hidden">
+  <h2>📅 Agency Schedule</h2><p class="lead">Upcoming activities and important dates.</p><div id="scheduleList" class="grid"></div>
 </section>
-</div>
-
-<!-- NEWS -->
-<div id="news" class="page">
-<section>
-<div class="heading"><h2>ANNOUNCEMENTS</h2><p>Latest news from MYTH LABEL.</p></div>
-<div class="notice"><h3>OFFICIAL WEBSITE OPENING</h3><p>Welcome to MYTH LABEL!<br>Selamat datang di website resmi MYTH LABEL!</p></div>
-<div class="notice"><h3>STAY TUNED</h3><p>More updates coming soon.<br>Nantikan informasi selanjutnya.</p></div>
+<section id="news" class="section hidden">
+  <h2>📢 Latest Announcements</h2><p class="lead">Official news and updates from MYTH LABEL.</p><div id="newsList" class="grid"></div>
 </section>
-</div>
-
-<!-- LOGIN -->
-<div id="login" class="page">
-<section>
-<div class="heading"><h2>MEMBER LOGIN</h2><p>Welcome back to MYTH LABEL.</p></div>
-<form id="loginForm">
-<h3>LOGIN</h3>
-<input type="email" placeholder="Email Address" required>
-<input type="password" placeholder="Password" required>
-<button class="btn">LOGIN</button>
-<p class="message" id="loginMessage"></p>
-</form>
+<section id="account" class="section hidden">
+  <h2>🔐 Account Access</h2><p class="lead">Create a demo profile or open the local admin editor.</p>
+  <div class="grid">
+    <div class="card"><h3>Register</h3><form class="form" id="registerForm"><label>Display name<input name="name" required></label><label>Email<input name="email" type="email" required></label><button class="btn primary">Create Demo Account</button></form><p id="registerStatus" class="status"></p></div>
+    <div class="card"><h3>Login</h3><form class="form" id="loginForm"><label>Email<input name="email" type="email" required></label><button class="btn">Continue</button></form><p id="loginStatus" class="status"></p></div>
+  </div>
+  <div class="admin-box">
+    <h3>⚙️ Local Admin Editor</h3>
+    <p class="muted">Panel demo untuk mengelola data di browser ini. Ini bukan sistem admin aman dan tidak membatasi pengunjung lain.</p>
+    <button class="btn primary" id="openAdmin">Open Admin Panel</button>
+    <div id="adminPanel" class="hidden">
+      <hr style="border-color:#594452;margin:20px 0">
+      <h3>Tambah Artist / Trainee</h3>
+      <form class="form" id="artistForm">
+        <label>Stage name<input name="name" required placeholder="Contoh: AERIN"></label>
+        <div class="two"><label>Group / Unit<input name="group" placeholder="Group name"></label><label>Status<select name="status"><option>Artist</option><option>Trainee</option></select></label></div>
+        <label>Position<input name="position" placeholder="Leader, Main Vocal, Dancer..."></label>
+        <label>Photo URL (optional)<input name="photo" type="url" placeholder="https://..."></label>
+        <button class="btn primary">Add to Artist List</button>
+      </form>
+      <h3 style="margin-top:25px">Tambah Announcement</h3>
+      <form class="form" id="announcementForm">
+        <label>Title<input name="title" required></label><label>Details<textarea name="details" required></textarea></label>
+        <button class="btn primary">Publish Announcement</button>
+      </form>
+      <h3 style="margin-top:25px">Tambah Schedule</h3>
+      <form class="form" id="scheduleForm">
+        <label>Activity<input name="activity" required></label><label>Date<input name="date" type="date" required></label><label>Details<input name="details"></label>
+        <button class="btn primary">Add Schedule</button>
+      </form>
+      <div class="item-actions"><button class="btn small" onclick="resetDemoData()">Reset demo data</button></div>
+      <p class="notice">Penting: data yang ditambahkan tersimpan di localStorage browser ini saja. Untuk mengelola data online yang sama bagi semua pengunjung, website perlu database dan autentikasi sungguhan.</p>
+      <p id="adminStatus" class="status"></p>
+    </div>
+  </div>
 </section>
-</div>
-
-<!-- REGISTER -->
-<div id="register" class="page">
-<section>
-<div class="heading"><h2>CREATE ACCOUNT</h2><p>Join the MYTH LABEL community.</p></div>
-<form id="registerForm">
+<footer class="footer">© 2026 MYTH LABEL Entertainment<br>Where Dreams Become Stars<br><span class="muted">Official website · All rights reserved</span></footer>
+</main>
+<script>
+const defaultData={
+ team:[
+  {name:"Founder",role:"Founder & Chief Executive Officer",desc:"Leads the vision and direction of MYTH LABEL."},
+  {name:"Creative Director",role:"Creative Direction",desc:"Oversees concepts, visuals, and creative projects."},
+  {name:"Artist Director",role:"Artist Management",desc:"Coordinates artist development and activities."}
+ ],
+ staff:[
+  {name:"Creative Team",role:"Design & Content",desc:"Visuals, posters, editing, and social media content."},
+  {name:"Artist Manager",role:"Artist Support",desc:"Schedules, projects, and artist coordination."},
+  {name:"Public Relations",role:"Communication",desc:"Official updates and community communication."}
+ ],
+ artists:[
+  {name:"Add Your First Idol",group:"MYTH LABEL",status:"Artist",position:"Edit this sample in Admin Panel",photo:""}
+ ],
+ news:[
+  {title:"Welcome to MYTH LABEL",details:"Our official website is now open. Stay tuned for future updates.",date:"2026"}
+ ],
+ schedule:[
+  {activity:"Agency Website Launch",date:"2026-12-26",details:"Official website introduction."}
+ ]
+};
+function loadData(){try{return JSON.parse(localStorage.getItem("mythLabelData"))||structuredClone(defaultData)}catch(e){return JSON.parse(JSON.stringify(defaultData))}}
+let data=loadData();
+function save(){localStorage.setItem("mythLabelData",JSON.stringify(data));renderAll()}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function card(title,role,desc,symbol="✦",photo=""){return `<article class="card"><div class="member-photo">${photo?`<img src="${esc(photo)}" alt="${esc(title)}" onerror="this.parentElement.textContent='✦'">`:symbol}</div><h3>${esc(title)}</h3><span class="pill">${esc(role)}</span><p>${esc(desc||"")}</p></article>`}
+function renderAll(){
+ document.getElementById("teamList").innerHTML=data.team.map(x=>card(x.name,x.role,x.desc,"👑")).join("");
+ document.getElementById("staffList").innerHTML=data.staff.map(x=>card(x.name,x.role,x.desc,"💼")).join("");
+ renderArtists("all");
+ document.getElementById("newsList").innerHTML=data.news.map(x=>`<article class="card"><h3>${esc(x.title)}</h3><p>${esc(x.details)}</p><span class="pill">${esc(x.date||"Announcement")}</span></article>`).join("")||'<p class="muted">No announcements yet.</p>';
+ document.getElementById("scheduleList").innerHTML=data.schedule.map(x=>`<article class="card"><div class="symbol">📅</div><h3>${esc(x.activity)}</h3><span class="pill">${esc(x.date)}</span><p>${esc(x.details)}</p></article>`).join("")||'<p class="muted">No schedule yet.</p>';
+}
+function renderArtists(filter){let list=data.artists.filter(x=>filter==="all"||x.status===filter);document.getElementById("artistList").innerHTML=list.map(x=>card(x.name,(x.status||"Artist")+" · "+(x.group||"Solo"),x.position,"🌟",x.photo)).join("")||'<p class="muted">No data available.</p>'}
+function filterArtists(f){renderArtists(f)}
+function showPage(id){document.querySelectorAll("main>section").forEach(s=>s.classList.toggle("hidden",s.id!==id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.go===id));window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.go)));
+function noLink(){alert("Tambahkan URL akun resmi di kode HTML terlebih dahulu.");return false}
+document.getElementById("auditionForm").addEventListener("submit",e=>{e.preventDefault();document.getElementById("auditionStatus").textContent="Terima kasih! Form demo sudah tercatat di halaman ini, tetapi belum dikirim ke agensi.";e.target.reset()});
+document.getElementById("registerForm").addEventListener("submit",e=>{e.preventDefault();let f=new FormData(e.target);localStorage.setItem("mythDemoUser",JSON.stringify({name:f.get("name"),email:f.get("email")}));document.getElementById("registerStatus").textContent="Demo profile dibuat di browser ini.";e.target.reset()});
+document.getElementById("loginForm").addEventListener("submit",e=>{e.preventDefault();let u=JSON.parse(localStorage.getItem("mythDemoUser")||"null");let email=new FormData(e.target).get("email");document.getElementById("loginStatus").textContent=u&&u.email===email?"Welcome back, "+u.name+"!":"Demo account tidak ditemukan di browser ini. Silakan register dahulu.";});
+document.getElementById("openAdmin").addEventListener("click",()=>{document.getElementById("adminPanel").classList.toggle("hidden")});
+document.getElementById("artistForm").addEventListener("submit",e=>{e.preventDefault();let f=new FormData(e.target);data.artists.push({name:f.get("name"),group:f.get("group"),status:f.get("status"),position:f.get("position"),photo:f.get("photo")});save();e.target.reset();document.getElementById("adminStatus").textContent="Artist/trainee ditambahkan pada browser ini."});
+document.getElementById("announcementForm").addEventListener("submit",e=>{e.preventDefault();let f=new FormData(e.target);data.news.unshift({title:f.get("title"),details:f.get("details"),date:new Date().toLocaleDateString("id-ID")});save();e.target.reset();document.getElementById("adminStatus").textContent="Announcement ditambahkan pada browser ini."});
+document.getElementById("scheduleForm").addEventListener("submit",e=>{e.preventDefault();let f=new FormData(e.target);data.schedule.push({activity:f.get("activity"),date:f.get("date"),details:f.get("details")});save();e.target.reset();document.getElementById("adminStatus").textContent="Schedule ditambahkan pada browser ini."});
+function resetDemoData(){if(confirm("Reset semua data demo ke data awal?")){data=JSON.parse(JSON.stringify(defaultData));save();document.getElementById("adminStatus").textContent="Data demo direset."}}
+renderAll();
+</script>
+</body>
+</html>
 <h3>REGISTER</h3>
 <input placeholder="Full Name" required>
 <input type="email" placeholder="Email Address" required>
